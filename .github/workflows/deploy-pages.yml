@@ -1,0 +1,45 @@
+name: Deploy site to GitHub Pages
+
+# Builds the static site and deploys it to GitHub Pages.
+# Uses configure-pages with enablement:true so Pages is turned on automatically
+# the first time this runs — no manual Settings toggle required.
+
+on:
+  push:
+    branches:
+      - claude/pk-digital-marketplace-site-czw5w7
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Allow one concurrent deployment
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
