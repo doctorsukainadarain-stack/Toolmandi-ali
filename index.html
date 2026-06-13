@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toolmandi — Pakistan's Digital Marketplace | Game Top-Ups, Gift Cards & More</title>
+  <meta name="description" content="Buy game top-ups, gift cards, game accounts and in-game items at the cheapest PKR prices. Pakistan's animated digital products marketplace." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+</head>
+<body>
+  <div class="scroll-progress"></div>
+  <div class="cursor-glow"></div>
+  <canvas id="bg-canvas"></canvas>
+  <div class="bg-grid"></div>
+
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="logo">🛒</span>Tool<b>mandi</b></a>
+      <nav class="nav-links">
+        <a href="#categories">Categories</a>
+        <a href="#deals">Deals</a>
+        <a href="#why">Why Us</a>
+        <a href="products.html">All Products</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn ghost sm" href="products.html">Browse</a>
+        <button class="btn sm cart-btn" data-open-cart>🛒 Cart<span class="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero with scroll-changing video layers -->
+  <section class="hero" id="top">
+    <div class="hero-video-stage">
+      <div class="hero-layer hero-l1 active" data-parallax="0.3"></div>
+      <div class="hero-layer hero-l2" data-parallax="0.3"></div>
+      <div class="hero-layer hero-l3" data-parallax="0.3"></div>
+      <div class="hero-stage-overlay"></div>
+    </div>
+
+    <div class="float-card fc-1"><span class="fc-emoji">🔫</span><div>PUBG 660 UC<br><span class="fc-price">Rs 2,275</span></div></div>
+    <div class="float-card fc-2"><span class="fc-emoji">🔥</span><div>Free Fire 1080💎<br><span class="fc-price">Rs 2,220</span></div></div>
+    <div class="float-card fc-3"><span class="fc-emoji">🎮</span><div>Steam $10<br><span class="fc-price">Rs 2,560</span></div></div>
+
+    <div class="container">
+      <div class="hero-inner">
+        <span class="eyebrow">🇵🇰 Pakistan's #1 Digital Marketplace</span>
+        <h1>Game Top-Ups & Gift Cards at the <span class="shimmer-text">Cheapest Rs Prices</span></h1>
+        <p class="lead">Instant delivery. Thousands of trusted sellers. UC, Diamonds, Robux, Steam, PlayStation, Razer Gold and more — all priced in Pakistani Rupees.</p>
+        <div class="hero-cta">
+          <a class="btn" href="products.html">🚀 Shop All Deals</a>
+          <a class="btn ghost" href="#categories">Explore Categories</a>
+        </div>
+        <div class="hero-badges">
+          <div class="hero-badge"><span class="ic">⚡</span> Instant Delivery</div>
+          <div class="hero-badge"><span class="ic">🔒</span> Buyer Protection</div>
+          <div class="hero-badge"><span class="ic">💸</span> Lowest PKR Prices</div>
+          <div class="hero-badge"><span class="ic">🕑</span> 24/7 Support</div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint"><div class="mouse"></div>Scroll</div>
+  </section>
+
+  <!-- Trusted brands marquee -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>🔫 PUBG Mobile</span><span>🔥 Free Fire</span><span>🎮 Steam</span><span>🎯 Valorant</span>
+      <span>🌠 Genshin Impact</span><span>🟥 Roblox</span><span>🐍 Razer Gold</span><span>🎮 PlayStation</span>
+      <span>🟩 Xbox</span><span>▶️ Google Play</span><span>🍎 Apple</span><span>⚔️ Mobile Legends</span>
+      <!-- duplicate for seamless loop -->
+      <span>🔫 PUBG Mobile</span><span>🔥 Free Fire</span><span>🎮 Steam</span><span>🎯 Valorant</span>
+      <span>🌠 Genshin Impact</span><span>🟥 Roblox</span><span>🐍 Razer Gold</span><span>🎮 PlayStation</span>
+      <span>🟩 Xbox</span><span>▶️ Google Play</span><span>🍎 Apple</span><span>⚔️ Mobile Legends</span>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <section class="section" id="stats">
+    <div class="container">
+      <div class="stats" data-stagger>
+        <div class="stat"><div class="num"><span data-count="1280000" data-suffix="+">0</span></div><div class="lbl">Orders Delivered</div></div>
+        <div class="stat"><div class="num"><span data-count="18500" data-suffix="+">0</span></div><div class="lbl">Verified Sellers</div></div>
+        <div class="stat"><div class="num">Rs <span data-count="120" data-suffix="+">0</span></div><div class="lbl">Cheapest Top-Up</div></div>
+        <div class="stat"><div class="num"><span data-count="4.9">0</span>★</div><div class="lbl">Avg. Buyer Rating</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="section" id="categories">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Shop by Category</span>
+        <h2>Everything digital, <span class="gradient-text">in one mandi</span></h2>
+        <div class="accent-line"></div>
+        <p>Five core categories pulled from the world's biggest digital marketplaces — re-priced for Pakistan.</p>
+      </div>
+      <div class="cat-grid" id="cat-grid"><!-- rendered by app.js --></div>
+    </div>
+  </section>
+
+  <!-- Cheapest deals -->
+  <section class="section" id="deals">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">🔥 Today's Cheapest</span>
+        <h2>Biggest discounts <span class="gradient-text">right now</span></h2>
+        <div class="accent-line"></div>
+        <p>Hand-picked lowest prices across every category, sorted by the steepest discount.</p>
+      </div>
+      <div class="product-grid" id="featured-grid"><!-- rendered by app.js --></div>
+      <div class="center" style="margin-top:34px" data-reveal>
+        <a class="btn" href="products.html">View Full Marketplace →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why us -->
+  <section class="section" id="why">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Why Toolmandi</span>
+        <h2>Built for Pakistani gamers</h2>
+        <div class="accent-line"></div>
+      </div>
+      <div class="feat-grid" data-stagger>
+        <div class="feat"><div class="ic">⚡</div><h3>Instant Delivery</h3><p>Most top-ups and gift cards land in your account within seconds of payment.</p></div>
+        <div class="feat"><div class="ic">💸</div><h3>Lowest PKR Prices</h3><p>Sellers compete to give you the cheapest rate — you always see the best deal first.</p></div>
+        <div class="feat"><div class="ic">🔒</div><h3>Buyer Protection</h3><p>Every order is covered. If it isn't delivered as described, you're refunded.</p></div>
+        <div class="feat"><div class="ic">🇵🇰</div><h3>Local Payments</h3><p>Designed around Pakistani wallets and pricing — no confusing currency math.</p></div>
+        <div class="feat"><div class="ic">⭐</div><h3>Rated Sellers</h3><p>Buy with confidence from sellers with thousands of verified reviews.</p></div>
+        <div class="feat"><div class="ic">🕑</div><h3>24/7 Support</h3><p>Stuck at 3am before a ranked push? Support is always one tap away.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-band" data-reveal="scale">
+        <span class="eyebrow">Ready to top up?</span>
+        <h2>Grab your deal before it's gone</h2>
+        <p>Join over a million Pakistani gamers buying digital goods the smart way.</p>
+        <a class="btn" href="products.html">Start Shopping 🚀</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><span class="logo">🛒</span>Tool<b>mandi</b></a>
+          <p style="margin-top:12px">Pakistan's animated digital products marketplace. Top-ups, gift cards, accounts and items at the cheapest Rs prices.</p>
+        </div>
+        <div><h4>Marketplace</h4><a href="products.html?cat=topup">Game Top-Ups</a><a href="products.html?cat=giftcard">Gift Cards</a><a href="products.html?cat=account">Game Accounts</a><a href="products.html?cat=items">In-Game Items</a><a href="products.html?cat=boost">Boosting</a></div>
+        <div><h4>Company</h4><a href="#why">Why Us</a><a href="#deals">Deals</a><a href="#categories">Categories</a><a href="products.html">All Products</a></div>
+        <div><h4>Support</h4><a href="#">Help Center</a><a href="#">Buyer Protection</a><a href="#">Contact</a><a href="#">FAQ</a></div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Toolmandi. Built for Pakistan 🇵🇰</span>
+        <span>Demo project — prices are representative, not a live feed.</span>
+      </div>
+      <p class="disclaimer">Disclaimer: Toolmandi is a demonstration marketplace inspired by sites like g2g.com and g2a.com. Product names are referenced for realism; pricing is indicative PKR data for demo purposes only and is not connected to any live seller feed. No real payments are processed.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
